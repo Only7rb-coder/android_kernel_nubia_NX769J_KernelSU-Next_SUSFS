@@ -1,0 +1,95 @@
+{
+  "device": {
+    "name": "Nubia RedMagic 9 Pro",
+    "model": "NX769J",
+    "variants": ["NX769J", "NX769S"],
+    "codenames": ["pineapple", "tiro"],
+    "soc": "Qualcomm Snapdragon 8 Gen 3 (SM8650)",
+    "stock_kernels": {
+      "2023-07": {
+        "os": "RedMagicOS 9 / 9.5 (Android 14)",
+        "uname": "6.1.25-android14-11-g71b43c3e005a-ab10734328",
+        "aosp_tag": "android14-6.1-2023-07_r7",
+        "aosp_commit": "71b43c3e005a15b83c564a835361e2b7aa56e086"
+      }
+    },
+    "page_size": "4k",
+    "boot_header_version": 4,
+    "boot_partition_size": 100663296,
+    "init_boot_partition_size": 8388608,
+    "vendor_boot_partition_size": 100663296,
+    "dtbo_partition_size": 25165824,
+    "recovery_partition_size": 104857600,
+    "super_partition_size": 12884901888,
+    "ab_slots": true
+  },
+  "version": "android14-6.1",
+  "build_system": "kleaf",
+  "default_target": "2023-07",
+  "targets": [
+    {
+      "date": "2023-07",
+      "sublevel": "25",
+      "aosp_tag": "android14-6.1-2023-07_r7",
+      "label": "stock-baseline",
+      "notes": "Verified stock RedMagic 9 Pro / 9S Pro (NX769J) GKI baseline (6.1.25-android14-11)"
+    },
+    {
+      "date": "2023-10",
+      "sublevel": "25",
+      "label": "update"
+    },
+    {
+      "date": "2024-05",
+      "sublevel": "75",
+      "label": "update"
+    },
+    {
+      "date": "2024-10",
+      "sublevel": "99",
+      "label": "update"
+    },
+    {
+      "date": "2025-01",
+      "sublevel": "118",
+      "label": "update"
+    },
+    {
+      "date": "2025-07",
+      "sublevel": "141",
+      "label": "update"
+    },
+    {
+      "date": "2025-09",
+      "sublevel": "145",
+      "label": "update"
+    },
+    {
+      "date": "2026-03",
+      "sublevel": "162",
+      "label": "update"
+    },
+    {
+      "date": "2026-06",
+      "sublevel": "172",
+      "label": "update"
+    },
+    {
+      "date": "2026-09",
+      "sublevel": "176",
+      "label": "update"
+    },
+    {
+      "date": "2026-12",
+      "sublevel": "182",
+      "label": "latest-quarterly",
+      "notes": "Latest quarterly Android 14 6.1 GKI release"
+    },
+    {
+      "date": "lts",
+      "sublevel": "X",
+      "label": "lts-tracking",
+      "notes": "Rolling Android 14 6.1 LTS branch"
+    }
+  ]
+}
