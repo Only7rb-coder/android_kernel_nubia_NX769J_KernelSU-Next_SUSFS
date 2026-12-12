@@ -288,6 +288,7 @@ if [ "$VARIANT" = "ksun-susfs" ]; then
   fi
 
   python3 "$REPO_ROOT/patches/susfs_restore_context.py" "50_add_susfs_in_gki-${GKI_FAMILY}.patch" "$COMMON"
+  python3 "$REPO_ROOT/patches/susfs_kallsyms_compat.py" "50_add_susfs_in_gki-${GKI_FAMILY}.patch" "$COMMON"
   patch -p1 < "50_add_susfs_in_gki-${GKI_FAMILY}.patch"
   python3 "$REPO_ROOT/patches/susfs_fdinfo_fanotify_arity.py" "$COMMON"
   python3 "$REPO_ROOT/patches/fix_selinux_hide.py" "$KERNEL_WS"
